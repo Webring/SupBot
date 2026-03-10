@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  bot:
+    container_name: sup_bot
+    build:
+      context: ..
+    environment:
+      - PHONE_NUMBER
+      - LAST_4_CARD_NUMBER
+      - BOT_TOKEN
